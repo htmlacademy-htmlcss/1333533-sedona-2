@@ -2,7 +2,7 @@
 
 * Студент: [Олег Лобанов](https://up.htmlacademy.ru/htmlcss-individual/2/user/1333533).
 * Наставник: [Малик Киров](https://htmlacademy.ru/profile/id17217).
-
+* Сайт: [Мой проект Седона] (https://oleg4355.github.io/1333533-sedona-2/).
 ---
 
 _Не удаляйте и не обращайте внимание на файлы:_<br>
